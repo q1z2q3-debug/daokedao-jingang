@@ -109,6 +109,7 @@ https://github.com/q1z2q3-debug/daokedao-jingang
 ## 九、许可
 
 正文与图版采用 [CC BY-NC-SA 4.0](LICENSE)：署名、非商业、相同方式共享。
+- 代码许可：本仓 `tools/`、`scripts/`、`app/` 内的构建代码与脚本采用 [MIT 许可](LICENSE-CODE)；正文内容、注释、译文、图版仍依根级 [CC BY-NC-SA 4.0](LICENSE)。
 
 ## 商业使用
 
