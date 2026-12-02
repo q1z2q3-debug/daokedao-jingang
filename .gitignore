@@ -10,3 +10,11 @@ apk/dist/
 apk/assets/book.html
 apk/assets/fonts/*.woff
 book/_print.html
+apk/versions/*.apk
+docs/dl/*.apk
+docs/apk/*.apk
+docs/downloads/*.apk
+packages/**/*.apk
+dl/*.apk
+*.tar
+backups/

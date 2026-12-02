@@ -47,7 +47,7 @@
 | [`book/金刚经·阅读版.html`](book/金刚经·阅读版.html) | **阅读版**。单文件自包含，无外链、无脚本，离线可开 | 283 KB |
 | [`scripts/build_html.py`](scripts/build_html.py) | **构建脚本**。md → pandoc → 后处理 → 内嵌 CSS 模板，可复跑重建 | — |
 | [`book/润泽说 道可道之金刚经.pdf`](book/润泽说%20道可道之金刚经.pdf) | **A5 成书 PDF**。182 页，封面＋双栏目录＋32 分正文＋附录 | 1.5 MB |
-| [`packages/apk-1.0.2-jingang/道可道-金刚经-1.0.2.apk`](packages/apk-1.0.2-jingang) | **安卓离线包**。零权限、字体内置、断网可读 | 2.7 MB |
+| [`packages/apk-1.0.2-jingang/道可道-金刚经-1.0.2.apk`](https://github.com/q1z2q3-debug/daokedao-jingang/releases/download/apk-v1.0.2/jingang-1.0.2.apk) | **安卓离线包**。零权限、字体内置、断网可读 | 2.7 MB |
 
 重跑构建：
 
@@ -113,3 +113,9 @@ https://github.com/q1z2q3-debug/daokedao-jingang
 ## 商业使用
 
 本书公开层为 CC BY-NC-SA 4.0；商业训练、商业分发与第三方素材边界见 [`NOTICE.md`](NOTICE.md)。
+
+## 资产规程
+
+- **安装包只走 Release**：APK 不入库、不经 GitHub Pages 分发；下载链接一律指向本仓 GitHub Release 资产，`apk/versions/` 仅作本地历代归档，不提交二进制。
+- **图片一律 WebP**：位图优先导出 `.webp`；`.jpg/.png` 大图不进单文件 HTML 与 APK 包体。
+- **不嵌 base64 大图**：单文件 HTML 与 APK 内只允许小图标／内联 SVG 走 base64，整幅插图外置为 WebP 或构建期资源。
